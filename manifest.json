@@ -1,11 +1,11 @@
 {
-    "name": "fluttermvvmrepo",
-    "short_name": "fluttermvvmrepo",
+    "name": "Headlines",
+    "short_name": "Headlines",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#000000",
+    "theme_color": "#000000",
+    "description": "A vertical news reader.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
